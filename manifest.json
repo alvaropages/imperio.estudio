@@ -1,0 +1,23 @@
+{
+  "name": "Imperio Barber Estudio",
+  "short_name": "Imperio Barber",
+  "description": "Gestión de agenda, clientes y servicios de Imperio Barber Estudio",
+  "start_url": "/admin",
+  "display": "standalone",
+  "background_color": "#0d1014",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait-primary",
+  "display_override": ["standalone", "window-control-overlay"],
+  "icons": [
+    {
+      "src": "imagenes/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "imagenes/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

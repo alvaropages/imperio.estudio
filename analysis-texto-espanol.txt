@@ -1,0 +1,297 @@
+﻿==== _authed-ChchpbPz.js ====
+  y
+  /agenda
+  /clientes
+  /servicios
+  /caja
+  /configuracion
+  IMPERIO
+  Atrás
+  Agenda
+  Clientes
+  Servicios y Ofertas
+  Cierre de caja
+  Configuración
+  fixed inset-y-0 left-0 z-40 hidden w-[220px] flex-col border-r border-border bg-card md:flex
+  flex-1 space-y-1 px-3 py-4
+  Cerrar sesión
+  Servicios
+  Caja
+  no-overscroll mx-auto w-full max-w-[1440px] px-4 pb-28 pt-4 md:px-6 md:pb-10 md:pt-6
+==== _authed-LvvrJx1U.js ====
+  En atención
+  Realizado y Cobrado
+  Cliente del día
+  Turnos hoy
+  Ahora en el local
+  Cobrado hoy
+  Turnos realizados
+  Clientes
+  Base total
+  space-y-6
+  Hoy
+  Imperio Barber Estudio
+  Resumen operativo del local.
+  /agenda
+  Ir a la agenda
+  Próximos turnos
+  Ver agenda
+  space-y-2 p-4
+  No quedan turnos agendados para hoy.
+  divide-y divide-border
+  Accesos rápidos
+  mt-3 space-y-2
+  /clientes
+  Ver clientes
+  /servicios
+  Servicios y precios
+  /caja
+  Cierre de caja
+  Ticket promedio de hoy
+==== agenda-ChGUOOg3.js ====
+  Semana anterior
+  Hoy
+  Semana siguiente
+  Elegir fecha
+  dia
+  Vista día · turnos por barbero
+  Vista semana completa
+  semana
+  Semana
+  Barbero
+  Todos los barberos
+  Nuevo turno
+  Cliente del día
+  space-y-3
+  Todavía no hay barberos cargados.
+  space-y-1.5
+  Sin turnos
+  nombre
+  precio
+  agenda
+  Realizado y Cobrado
+==== agenda-utils-DraGr9gD.js ====
+  EEEE, MMMM do, y
+  MMMM do, y
+  MMM d, y
+  O
+  Su
+  en-US
+  menos de un segundo
+  menos de un minuto
+  alrededor de 1 hora
+  1 hora
+  1 día
+  alrededor de 1 semana
+  1 semana
+  alrededor de 1 mes
+  1 mes
+  alrededor de 1 año
+  1 año
+  más de 1 año
+  casi 1 año
+  en
+  EEEE, d 'de' MMMM 'de' y
+  d 'de' MMMM 'de' y
+  d MMM y
+  dd/MM/y
+  'el' eeee 'pasado a la' p
+  'ayer a la' p
+  'hoy a la' p
+  'mañana a la' p
+  eeee 'a la' p
+  'el' eeee 'pasado a las' p
+  'ayer a las' p
+  'hoy a las' p
+  'mañana a las' p
+  eeee 'a las' p
+  es
+  antes de cristo
+  después de cristo
+  o
+  sá
+  mié
+  sáb
+  miércoles
+  sábado
+  mañana
+  de la mañana
+  de la tarde
+  de la noche
+  En atención
+  Realizado y Cobrado
+  Cancelado / No asistió
+  Mercado Pago
+  EEEE d 'de' MMMM
+==== caja-C1BknQjy.js ====
+  Rendimiento por barbero
+  en el día
+  Sin turnos registrados este día.
+  divide-y divide-border
+  cortes
+  · promedio
+  Por medio de pago
+  Realizado y Cobrado
+  En atención
+  Cancelado / No asistió
+  Sin especificar
+  sin
+  Barbero eliminado
+  Sin asignar
+  Total recaudado
+  Cobrado en la jornada
+  Cortes cobrados
+  Ticket promedio
+  Por corte cobrado
+  Sin cobrar o cerrar
+  space-y-4
+  Cierre de caja
+  Hoy
+  Control financiero de la jornada.
+  Día anterior
+  Día siguiente
+  Jornada cerrada: no quedan turnos pendientes.
+  turnos sin cobrar o cerrar antes del cierre.
+==== ClienteDelDiaDialog-cPA9Tkfp.js ====
+  sm:max-w-lg max-sm:left-0 max-sm:right-0 max-sm:translate-x-0 max-sm:bottom-0 max-sm:top-auto max-sm:max-h-[92vh] max-sm:overflow-y-auto max-sm:translate-y-0 max-sm:rounded-b-none
+  Cliente del día
+  Registro rápido sin turno previo. Fecha y hora se toman automáticamente.
+  space-y-4
+  space-y-2
+  Barbero
+  space-y-1.5
+  cliente-dia
+  Nombre o alias
+  Ej: Martín, el de la moto
+  Servicio
+  grid max-h-56 grid-cols-2 gap-2 overflow-y-auto
+  Se registra hoy a las
+  En atención
+  Cancelar
+  Iniciar atención
+==== ClienteDialog-opxZAo2D.js ====
+  ,telefono:
+  ,notas:
+  ,telefono:n.telefono||
+  ,notas:n.notas||
+==== CobroDialog-CDL66IO0.js ====
+  sm:max-w-md max-sm:left-0 max-sm:right-0 max-sm:translate-x-0 max-sm:bottom-0 max-sm:top-auto max-sm:translate-y-0 max-sm:rounded-b-none
+  Registrar cobro
+  space-y-4
+  space-y-1.5
+  monto-cobro
+  Medio de pago
+  Cancelar
+  Confirmar cobro
+==== configuracion-Bja6FJuW.js ====
+  Se elimina tu usuario y se cierra la sesión en este dispositivo.
+  No vas a poder volver a ingresar con este correo, salvo que un administrador te invite otra vez.
+  Los turnos, clientes, servicios y la caja del local no se borran.
+  Esta acción es definitiva y no se puede deshacer.
+  No pudimos actualizar el barbero. Probá de nuevo.
+  space-y-4
+  Configuración
+  Horarios del local y equipo de barberos.
+  Datos del local
+  mt-4 space-y-4
+  space-y-1.5
+  cfg-nombre
+  Nombre
+  cfg-apertura
+  Apertura
+  apertura
+  cfg-cierre
+  Cierre
+  cierre
+  Guardar cambios
+  Barberos
+  mt-4 divide-y divide-border
+  Sin barberos cargados.
+  Inactivo
+  Activo en agenda
+  Editar barbero
+  No pudimos guardar el barbero. Probá de nuevo.
+==== login-s5tPkTTR.js ====
+  LogIn
+  Unable to sign in
+  login
+==== mfa-CgnQ9b63.js ====
+  Authenticator app
+  Use an app like Google Authenticator or Duo to generate secure sign-in codes.
+  Text messages
+  Get sign-in codes sent to your phone by text message.
+  Two-factor authentication
+  Add an extra layer of protection when signing in. You'll be asked for a code each time you sign in.
+  space-y-4
+  Sign in to continue
+  Continue with
+  Continue with SSO
+  space-y-2
+  mfa-email
+  Email
+  absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground
+  email
+  mfa-password
+  Password
+  password
+  current-password
+  Continue
+==== NuevoTurnoDialog-DmZ_bGzE.js ====
+  ?le?.nombre||
+  ,e.telefono?
+  nuevo
+  ,estado:
+==== ServicioDialog-_q2oF170.js ====
+  sm:max-w-lg max-sm:left-0 max-sm:right-0 max-sm:translate-x-0 max-sm:bottom-0 max-sm:top-auto max-sm:max-h-[92vh] max-sm:overflow-y-auto max-sm:translate-y-0 max-sm:rounded-b-none
+  Editar servicio
+  Nuevo servicio
+  space-y-1.5 sm:col-span-2
+  srv-nombre
+  Nombre
+  nombre
+  Corte clásico
+  space-y-1.5
+  srv-precio
+  Precio
+  precio
+  Está en oferta
+  Se muestra destacado en la agenda.
+  Precio de oferta
+  Servicio activo
+  Los inactivos no se ofrecen al agendar.
+  activo
+  Cancelar
+  Guardar servicio
+==== servicios-C-wkP4US.js ====
+  servicios
+  precio
+  No pudimos actualizar el servicio. Probá de nuevo.
+  space-y-4
+  Servicios y Ofertas
+  Precios y duraciones que se usan al crear turnos.
+  Nuevo servicio
+  Todavía no hay servicios cargados.
+  Editar servicio
+  Inactivo
+  Activo
+  No pudimos guardar el servicio. Probá de nuevo.
+==== index-DSp-9I0K.js ====
+  Minified React error #
+  password
+  error
+  Error
+  $TSR/Error
+  No response body for framed response
+  Stream processing error:
+  Hide Error
+  Show Error
+  code
+  continue
+  No mutationFn found
+  Error reading query stream:
+  y
+  --swipe-amount-y
+  /login
+  /forgot-password
+  /reset-password
+  intent

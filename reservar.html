@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Reservá tu turno — Imperio Barber Estudio</title>
+  <meta name="description" content="Reservá tu corte de cabello en Imperio Barber Estudio. Confirmación por WhatsApp." />
+  <meta name="theme-color" content="#0D0E12" />
+  <link rel="icon" href="imagenes/logo.png" />
+  <link rel="stylesheet" href="reservar.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="head">
+      <img class="logo" src="imagenes/logo.png" alt="Imperio Barber Estudio" />
+      <p class="eyebrow">IMPERIO BARBER ESTUDIO</p>
+      <h1>Reservá tu turno</h1>
+      <p class="sub" id="subtitle">Elegí servicio, día y horario. Te confirmamos por WhatsApp.</p>
+    </header>
+
+    <form id="form-reserva" novalidate>
+      <section class="block">
+        <div class="block-title"><span class="num">1</span><h2>¿Qué te hacemos?</h2></div>
+        <div id="servicios" class="cards"></div>
+      </section>
+
+      <section class="block">
+        <div class="block-title"><span class="num">2</span><h2>¿Con quién?</h2></div>
+        <div id="barberos" class="chips"></div>
+      </section>
+
+      <section class="block">
+        <div class="block-title"><span class="num">3</span><h2>Día y horario</h2></div>
+        <div class="field">
+          <label for="fecha">Fecha</label>
+          <input id="fecha" name="fecha" type="date" class="input input-lg" required />
+        </div>
+        <div class="field" style="margin-top:14px">
+          <label>Horarios disponibles <span id="slot-caption" class="muted"></span></label>
+          <div id="horarios" class="slots"></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-title"><span class="num">4</span><h2>Tus datos</h2></div>
+        <div class="field">
+          <label for="nombre">Nombre y apellido</label>
+          <input id="nombre" name="nombre" type="text" class="input input-lg" placeholder="Ej: Martín García" autocomplete="name" required />
+        </div>
+        <div class="field" style="margin-top:14px">
+          <label for="whatsapp">Número de WhatsApp</label>
+          <input id="whatsapp" name="whatsapp" type="tel" class="input input-lg" placeholder="+54 9 11 1234-5678" inputmode="tel" autocomplete="tel" required />
+          <span class="hint">Con código de país. Ej: +54 9 11 1234-5678. Solo lo usamos para confirmarte el turno.</span>
+        </div>
+        <div class="field" style="margin-top:14px">
+          <label for="nota">Nota opcional</label>
+          <input id="nota" name="nota" type="text" class="input" placeholder="Ej: corte con tijera, pelado..." maxlength="180" />
+        </div>
+      </section>
+
+      <div id="error" class="error-box hidden"></div>
+      <button id="btn-enviar" class="btn btn-block btn-lg" type="submit">Solicitar turno</button>
+      <p class="final-note">La solicitud llega al local y te confirmamos la disponibilidad por WhatsApp.</p>
+    </form>
+
+    <section id="confirmacion" class="confirm hidden">
+      <div class="check">✓</div>
+      <h2>¡Solicitud enviada!</h2>
+      <p>Recibimos tu pedido. Te vamos a escribir por WhatsApp para confirmarlo.</p>
+      <div id="resumen" class="resumen"></div>
+      <button id="btn-otra" class="btn btn-outline btn-block" type="button">Hacer otra reserva</button>
+    </section>
+
+    <footer class="foot">
+      <p id="horario-local">Horario: 09:00 a 21:00</p>
+      <!-- Link al admin - este se ocultará o cambiará según el deployment -->
+      <a id="link-admin" href="#" target="_blank" rel="noopener">Panel admin</a>
+    </footer>
+  </div>
+  <div id="toast-root"></div>
+  <script src="reservar.js"></script>
+</body>
+</html>

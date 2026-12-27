@@ -1,0 +1,14 @@
+{
+  "_origen": "Reconstrucción del estado público de la app el 27/12/2026. Las colecciones privadas devolvieron [] sin autenticación.",
+  "Configuracion": [],
+  "Barbero": [],
+  "Servicio": [],
+  "Cliente": [],
+  "Turno": [],
+  "configuracionPorDefecto": {
+    "nombre_local": "Imperio Barber Estudio",
+    "apertura": "09:00",
+    "cierre": "21:00",
+    "intervalo_min": 30
+  }
+}

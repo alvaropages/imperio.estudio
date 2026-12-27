@@ -1,0 +1,27 @@
+{
+  "_nota": "Datos iniciales de ejemplo para la versión local. Editables desde el admin.",
+  "Configuracion": [
+    {
+      "id": "cfg-1",
+      "nombre_local": "Imperio Barber Estudio",
+      "apertura": "09:00",
+      "cierre": "21:00",
+      "intervalo_min": 30
+    }
+  ],
+  "Barbero": [
+    { "id": "bar-1", "nombre": "Mateo", "color_identificador": "#3B82F6", "activo": true, "created_date": "2026-01-01T00:00:00.000Z" },
+    { "id": "bar-2", "nombre": "Lucas", "color_identificador": "#10B981", "activo": true, "created_date": "2026-01-01T00:01:00.000Z" },
+    { "id": "bar-3", "nombre": "Sofía", "color_identificador": "#8B5CF6", "activo": true, "created_date": "2026-01-01T00:02:00.000Z" }
+  ],
+  "Servicio": [
+    { "id": "srv-1", "nombre": "Corte clásico", "precio": 12000, "duracion_min": 30, "es_oferta": false, "precio_oferta": 0, "activo": true },
+    { "id": "srv-2", "nombre": "Corte + barba", "precio": 18000, "duracion_min": 60, "es_oferta": true, "precio_oferta": 15000, "activo": true },
+    { "id": "srv-3", "nombre": "Barba", "precio": 8000, "duracion_min": 30, "es_oferta": false, "precio_oferta": 0, "activo": true },
+    { "id": "srv-4", "nombre": "Corte infantil", "precio": 10000, "duracion_min": 30, "es_oferta": false, "precio_oferta": 0, "activo": true },
+    { "id": "srv-5", "nombre": "Fade + diseño", "precio": 15000, "duracion_min": 45, "es_oferta": false, "precio_oferta": 0, "activo": true },
+    { "id": "srv-6", "nombre": "Combo completo", "precio": 22000, "duracion_min": 75, "es_oferta": true, "precio_oferta": 19000, "activo": true }
+  ],
+  "Cliente": [],
+  "Turno": []
+}

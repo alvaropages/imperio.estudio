@@ -1,0 +1,107 @@
+{
+  "app": {
+    "nombre": "Imperio Barber Estudio",
+    "appId": "6b049afbfb17c9d70fe09f9a",
+    "url": "https://hopeful-imperio-barber-flow.base44.app",
+    "idioma": "es",
+    "moneda": "ARS",
+    "locale": "es-AR",
+    "temaPorDefecto": "dark",
+    "descripcion": "Gestión de agenda, clientes y servicios de Imperio Barber Estudio."
+  },
+  "api": {
+    "base": "/api/apps/6b049afbfb17c9d70fe09f9a/entities",
+    "auth": "/api/apps/6b049afbfb17c9d70fe09f9a/auth",
+    "operaciones": ["list", "filter", "get", "create", "update", "delete", "count"],
+    "accesoPublico": {
+      "Configuracion": "200 []",
+      "Barbero": "200 []",
+      "Servicio": "200 []",
+      "Cliente": "200 []",
+      "Turno": "200 []",
+      "User": "401 Authentication required to list users"
+    }
+  },
+  "entidades": {
+    "Configuracion": {
+      "campos": {
+        "nombre_local": { "tipo": "string", "defecto": "Imperio Barber Estudio" },
+        "apertura": { "tipo": "time", "defecto": "09:00" },
+        "cierre": { "tipo": "time", "defecto": "21:00" },
+        "intervalo_min": { "tipo": "number", "defecto": 30, "min": 15, "step": 15 }
+      }
+    },
+    "Barbero": {
+      "campos": {
+        "nombre": { "tipo": "string", "ejemplo": "Barbero 1" },
+        "color_identificador": { "tipo": "color", "paleta": ["#3B82F6", "#10B981", "#8B5CF6", "#F59E0B", "#EC4899", "#06B6D4"] },
+        "activo": { "tipo": "boolean", "defecto": true },
+        "created_date": { "tipo": "datetime" }
+      }
+    },
+    "Servicio": {
+      "campos": {
+        "nombre": { "tipo": "string", "ejemplo": "Corte clásico" },
+        "precio": { "tipo": "number", "defecto": 0 },
+        "duracion_min": { "tipo": "number", "defecto": 30 },
+        "es_oferta": { "tipo": "boolean", "defecto": false },
+        "precio_oferta": { "tipo": "number", "defecto": 0 },
+        "activo": { "tipo": "boolean", "defecto": true }
+      }
+    },
+    "Cliente": {
+      "campos": {
+        "nombre": { "tipo": "string" },
+        "telefono": { "tipo": "string", "ejemplo": "11 5555-5555" },
+        "tipo": { "tipo": "enum", "opciones": ["Habitual", "Cliente del día"], "defecto": "Habitual" },
+        "notas": { "tipo": "string", "ayuda": "Preferencias, máquina, productos..." },
+        "fecha_ultimo_corte": { "tipo": "date" }
+      }
+    },
+    "Turno": {
+      "campos": {
+        "barbero_id": { "tipo": "string", "ref": "Barbero" },
+        "cliente_id": { "tipo": "string|null", "ref": "Cliente" },
+        "cliente_nombre": { "tipo": "string" },
+        "cliente_telefono": { "tipo": "string" },
+        "nuevo_cliente": { "tipo": "boolean" },
+        "servicio_nombre": { "tipo": "string" },
+        "fecha": { "tipo": "date", "formato": "yyyy-MM-dd" },
+        "hora_fijada": { "tipo": "time", "formato": "HH:mm" },
+        "duracion_min": { "tipo": "number", "defecto": 30, "step": 15 },
+        "origen": { "tipo": "enum", "opciones": ["Agendado", "Cliente del día"] },
+        "estado": { "tipo": "enum", "opciones": ["Agendado", "En atención", "Realizado y Cobrado", "Cancelado / No asistió"] },
+        "monto_cobrado": { "tipo": "number", "defecto": 0 },
+        "medio_pago": { "tipo": "enum", "opciones": ["Efectivo", "Tarjeta", "Transferencia", "Mercado Pago"] }
+      }
+    }
+  },
+  "catalogos": {
+    "estados": ["Agendado", "En atención", "Realizado y Cobrado", "Cancelado / No asistió"],
+    "estilosEstados": {
+      "Agendado": { "short": "Agendado", "stripe": "bg-blue-500", "dot": "bg-blue-500", "color": "#3B82F6" },
+      "En atención": { "short": "En atención", "stripe": "bg-yellow-500", "dot": "bg-yellow-500", "color": "#EAB308" },
+      "Realizado y Cobrado": { "short": "Realizado", "stripe": "bg-green-500", "dot": "bg-green-500", "color": "#22C55E" },
+      "Cancelado / No asistió": { "short": "Cancelado", "stripe": "bg-red-500", "dot": "bg-red-500", "color": "#EF4444" }
+    },
+    "mediosDePago": ["Efectivo", "Tarjeta", "Transferencia", "Mercado Pago"],
+    "tiposCliente": ["Habitual", "Cliente del día"],
+    "origenesTurno": ["Agendado", "Cliente del día"],
+    "coloresBarbero": ["#3B82F6", "#10B981", "#8B5CF6", "#F59E0B", "#EC4899", "#06B6D4"],
+    "fallbackBarbero": { "nombre": "Sin asignar", "nombreEliminado": "Barbero eliminado", "color": "#9CA3AF" },
+    "medioNoEspecificado": "Sin especificar"
+  },
+  "rutas": ["/", "/agenda", "/clientes", "/servicios", "/caja", "/configuracion", "/login", "/register", "/forgot-password", "/reset-password"],
+  "paletaCss": {
+    "dark": {
+      "background": "228 16% 6%", "foreground": "0 0% 100%", "card": "225 15% 10%",
+      "popover": "225 15% 15%", "muted": "225 15% 15%", "muted-foreground": "218 12% 74%",
+      "border": "225 15% 21%", "primary": "38 92% 50%", "destructive": "0 84% 60%"
+    },
+    "light": {
+      "background": "0 0% 100%", "foreground": "228 16% 8%", "card": "0 0% 100%",
+      "popover": "0 0% 100%", "muted": "220 14% 96%", "muted-foreground": "220 10% 38%",
+      "border": "220 13% 91%", "primary": "38 92% 50%", "destructive": "0 84% 60%"
+    }
+  }
+}

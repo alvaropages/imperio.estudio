@@ -1,0 +1,774 @@
+﻿LayoutDashboard
+rect
+10lvy0
+16une8
+1hutg5
+ldoo1y
+LogOut
+path
+M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4
+1uf3rs
+polyline
+16 17 21 12 16 7
+1gabdz
+line
+1uyos4
+Settings
+,key:
+,cy:
+read
+resolveKeyframes
+update
+preRender
+render
+postRender
+animate
+variants
+whileHover
+whileTap
+exit
+whileInView
+whileFocus
+whileDrag
+drag
+dragControls
+onHoverStart
+onHoverEnd
+onTap
+onTapStart
+onTapCancel
+onPan
+onPanStart
+onPanSessionStart
+onPanEnd
+onViewportEnter
+onViewportLeave
+layout
+layoutId
+.split(
+motionComponentSymbol
+object
+current
+function
+$1-$2
+data-
+framerAppearId
+html
+data-framer-portal-id
+string
+both
+boolean
+transformPerspective
+translateX
+translateY
+translateZ
+scale
+scaleX
+scaleY
+rotate
+rotateX
+rotateY
+rotateZ
+skew
+skewX
+skewY
+number
+perspective
+,array:
+baseFrequency
+diffuseConstant
+kernelMatrix
+kernelUnitLength
+keySplines
+keyTimes
+limitingConeAngle
+markerHeight
+markerWidth
+numOctaves
+targetX
+targetY
+surfaceScale
+specularConstant
+specularExponent
+stdDeviation
+tableValues
+viewBox
+gradientTransform
+pathLength
+startOffset
+textLength
+lengthAdjust
+origin
+attr
+width
+height
+none
+stop
+finished
+time
+speed
+startTime
+flatten
+play
+pause
+cancel
+complete
+linear(0, 1)
+linearEasing
+;return
+,ease:
+,easeIn:
+,easeOut:
+,easeInOut:
+touch
+pointerleave
+pointerenter
+mouse
+BUTTON
+INPUT
+SELECT
+TEXTAREA
+Enter
+pointer
+down
+keyup
+blur
+keydown
+pointerup
+pointercancel
+tabindex
+pointerdown
+focus
+left
+right
+bottom
+11.18.2
+change
+willChange
+green
+blue
+rgba(
+saturation
+lightness
+hsla(
+color
+auto
+zIndex
+url(
+display
+visibility
+property.
+spring
+loop
+keyframes
+linear
+Spring duration must be 10 seconds or less
+duration
+bounce
+stiffness
+damping
+mass
+Cubic bezier arrays must contain four numerical values.
+Both input and output ranges must be the same length
+easeInOut
+running
+idle
+mirror
+paused
+reverse
+clipPath
+filter
+transform
+alternate
+normal
+inertia
+easeOut
+beforeChildren
+AnimationStart
+AnimationComplete
+pointermove
+contents
+dragConstraints
+measure
+resize
+didUpdate
+animationComplete
+TopLeft
+TopRight
+BottomLeft
+BottomRight
+originX
+originY
+snapshot
+LayoutMeasure
+projectionUpdate
+animationStart
+size
+BeforeLayoutMeasure
+applewebkit/
+chrome/
+position
+preserve-aspect
+Start
+onHover
+:focus-visible
+some
+amount
+margin
+root
+(prefers-reduced-motion)
+Update
+LayoutAnimationStart
+LayoutAnimationComplete
+never
+always
+renderRequest
+animation
+/agenda
+/clientes
+/servicios
+/caja
+/configuracion
+header
+IMPERIO
+Barber Estudio
+button
+Atrás
+Dashboard
+Agenda
+Clientes
+Servicios y Ofertas
+Cierre de caja
+Configuración
+aside
+span
+Staff
+Cerrar sesión
+Inicio
+Servicios
+Caja
+Ajustes
+safe-bottom fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card/95 backdrop-blur md:hidden
+mx-auto grid max-w-lg grid-cols-6
+page
+(pointer: coarse)
+pointer-events-none absolute inset-x-0 top-1 z-20 flex justify-center md:hidden
+forward
+back
+main
+ArrowRight
+M5 12h14
+1ays0h
+m12 5 7 7-7 7
+xquz4c
+,value:String(r.length),icon:s,hint:
+,value:String(A),icon:f,hint:
+,value:String(v),icon:c,hint:
+,children:t?y(g(t)):
+,children:
+,children:D?
+,className:
+Circle
+circle
+1mglay
+icon
+Semana anterior
+Semana siguiente
+date
+Elegir fecha
+Vista día · turnos por barbero
+Vista semana completa
+Día (3 cols)
+semana
+Semana
+Barbero
+todos
+Todos los barberos
+Nuevo turno
+Cliente del día
+name
+useIsHydrated
+subscribe
+useIsHydratedModern
+rovingFocusGroup.onEntryFocus
+RovingFocusGroup
+RovingFocusGroupImpl
+RovingFocusGroupItem
+last
+prev
+next
+first
+ArrowLeft
+getDirectionAwareKey
+vertical
+horizontal
+ArrowUp
+ArrowDown
+getFocusIntent
+focusFirst
+wrapArray
+PageUp
+Home
+PageDown
+Menu
+handleKeyDown
+handlePointer
+handleBlur
+MenuAnchor
+MenuPortal
+MenuContent
+MenuRootContentModal
+MenuRootContentNonModal
+MenuContent.ScrollLock
+menu
+handleSelect
+MenuItemImpl
+menuitemcheckbox
+mixed
+MenuCheckboxItem
+MenuRadioGroup
+onValueChange
+MenuRadioItem
+menuitemradio
+MenuItemIndicator
+separator
+MenuSeparator
+MenuSub
+MenuSubTrigger
+MenuSubContent
+open
+closed
+getOpenState
+indeterminate
+isIndeterminate
+checked
+unchecked
+getCheckedState
+getNextMatch
+isPointInPolygon
+isPointerInGraceArea
+whenMouse
+DropdownMenu
+DropdownMenuTrigger
+DropdownMenuContent
+DropdownMenuLabel
+DropdownMenuItem
+DropdownMenuCheckboxItem
+DropdownMenuRadioItem
+DropdownMenuItemIndicator
+DropdownMenuSeparator
+DropdownMenuSubTrigger
+DropdownMenuSubContent
+pl-8
+,style:r,className:n(
+Todavía no hay barberos cargados.
+Sin turnos
+week
+nombre
+precio
+agenda
+,tipo:
+Realizado y Cobrado
+less than a second
+1 second
+half a minute
+less than a minute
+1 minute
+about 1 hour
+1 hour
+1 day
+about 1 week
+1 week
+about 1 month
+1 month
+about 1 year
+1 year
+over 1 year
+almost 1 year
+EEEE, MMMM do, y
+MMMM do, y
+MMM d, y
+MM/dd/yyyy
+full
+h:mm:ss a zzzz
+h:mm:ss a z
+h:mm:ss a
+h:mm a
+standalone
+formatting
+Before Christ
+Anno Domini
+wide
+1st quarter
+2nd quarter
+3rd quarter
+4th quarter
+January
+February
+March
+April
+June
+July
+August
+September
+October
+November
+December
+Sunday
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+morning
+afternoon
+evening
+night
+midnight
+noon
+a.m.
+p.m.
+in the morning
+in the afternoon
+in the evening
+at night
+en-US
+:case
+:return n.toUpperCase();case
+:return n;case
+abbreviated
+GGGGG
+narrow
+year
+quarter
+QQQQQ
+qqqqq
+month
+MMMMM
+LLLLL
+dayOfYear
+EEEEE
+EEEEEE
+short
+eeeee
+eeeeee
+ccccc
+cccccc
+iiiii
+iiiiii
+aaaaa
+bbbbb
+BBBBB
+hour
+minute
+second
+XXXX
+xxxx
+,A(r,t)).replace(
+Invalid time value
+menos de un segundo
+1 segundo
+medio minuto
+menos de un minuto
+1 minuto
+alrededor de 1 hora
+1 hora
+1 día
+alrededor de 1 semana
+1 semana
+alrededor de 1 mes
+1 mes
+alrededor de 1 año
+1 año
+más de 1 año
+casi 1 año
+hace
+d MMM y
+dd/MM/y
+HH:mm:ss zzzz
+HH:mm:ss z
+HH:mm:ss
+HH:mm
+antes de cristo
+después de cristo
+1º trimestre
+2º trimestre
+3º trimestre
+4º trimestre
+enero
+febrero
+marzo
+abril
+mayo
+junio
+julio
+agosto
+septiembre
+octubre
+noviembre
+diciembre
+domingo
+lunes
+martes
+miércoles
+jueves
+viernes
+sábado
+mañana
+tarde
+noche
+medianoche
+mediodia
+de la mañana
+de la tarde
+de la noche
+09:00
+21:00
+Agendado
+En atención
+Cancelado / No asistió
+Efectivo
+Tarjeta
+Transferencia
+Mercado Pago
+Realizado
+Cancelado
+00:00
+yyyy-MM-dd
+ArrowLeftRight
+M8 3 4 7l4 4
+9rb6wj
+M4 7h16
+6tx8e3
+m16 21 4-4-4-4
+siv7j2
+M20 17H4
+h6l3hr
+Banknote
+9lu3g6
+1c9p78
+M6 12h.01M18 12h.01
+113zkx
+CircleCheck
+m9 12 2 2 4-4
+dzmm74
+CircleDollarSign
+M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8
+1h4pet
+M12 18V6
+zqpxq5
+Clock
+12 6 12 12 16 14
+68esgv
+CreditCard
+ynyp8z
+1b3vmo
+Receipt
+M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z
+q3az6g
+M12 17.5v-11
+1jc1ny
+Rendimiento por barbero
+en el día
+Sin turnos registrados este día.
+corte
+cortes
+· promedio
+Por medio de pago
+Sin especificar
+Barbero eliminado
+Sin asignar
+,value:g(S.total),icon:u,hint:
+,value:String(S.cortes),icon:T,hint:
+,value:g(S.ticket),icon:c,hint:
+,value:String(S.pendientes.length),icon:C,hint:
+,size:
+,children:y?
+,S.pendientes.length,
+),w(
+,autoFocus:!0,placeholder:
+,g(),
+,(0,v.jsx)(
+,estado:
+textarea
+,telefono:
+,notas:
+,e.target.value),placeholder:
+,type:
+Phone
+).toLowerCase().includes(D)):T;return(0,y.jsxs)(
+,variant:
+,(0,y.jsx)(
+Registrar cobro
+monto-cobro
+Monto cobrado
+Medio de pago
+Cancelar
+Confirmar cobro
+set-cookie
+constructor
+prototype
+createServerOnlyFn() functions can only be called on the server!
+client
+server
+validator
+inputValidator
+User middleware returned undefined. You must call next() or return a result in your middlewares.
+parse
+Invalid validator type!
+Save
+M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z
+1c8476
+M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7
+1ydtos
+M7 3v4a1 1 0 0 0 1 1h7
+t51u73
+AlertDialog
+AlertDialogTrigger
+AlertDialogPortal
+AlertDialogOverlay
+AlertDialogContent
+alertdialog
+AlertDialogTitle
+AlertDialogDescription
+AlertDialogAction
+AlertDialogCancel
+);return(0,I.jsxs)(
+No pudimos actualizar el barbero. Probá de nuevo.
+Horarios del local y equipo de barberos.
+section
+Datos del local
+cfg-nombre
+Nombre
+cfg-apertura
+Apertura
+apertura
+cfg-cierre
+Cierre
+cierre
+cfg-intervalo
+Intervalo de la agenda (min)
+Guardando...
+Guardado
+Guardar cambios
+Barberos
+Agregar
+Sin barberos cargados.
+Inactivo
+Activo en agenda
+ghost
+Editar barbero
+No pudimos guardar el barbero. Probá de nuevo.
+m12 19-7-7 7-7
+1l729n
+M19 12H5
+x3x0zl
+,subtitle:
+,autoComplete:
+LogIn
+M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4
+u53s6r
+10 17 15 12 10 7
+1ail0h
+v6grx8
+Invalid app ID
+POST
+include
+application/json
+Unable to sign in
+login
+,returnTo:e,className:
+,placeholder:
+,returnTo:e,children:
+MessageSquare
+M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z
+1lielz
+totp
+Authenticator app
+Use an app like Google Authenticator or Duo to generate secure sign-in codes.
+Text messages
+Get sign-in codes sent to your phone by text message.
+list
+session-record-block
+Two-factor authentication
+setup
+/mfa
+disable
+mx-auto w-6 h-6 animate-spin text-muted-foreground
+true
+Enabled
+Replace
+Enable
+Disable
+Done
+,disabled:h,onClick:r,children:
+,flag:
+,name:
+the app
+,description:
+),children:
+),F(
+),L(
+),z(
+),V(
+,label:
+,e.telefono?
+existente
+nuevo
+,children:(0,C.jsxs)(
+,(0,C.jsx)(
+,onClick:V,className:
+token
+Editar servicio
+Nuevo servicio
+srv-nombre
+Corte clásico
+srv-precio
+Precio
+srv-dur
+Duración (min)
+Está en oferta
+Se muestra destacado en la agenda.
+srv-oferta
+Precio de oferta
+Servicio activo
+Los inactivos no se ofrecen al agendar.
+activo
+Guardar servicio
+servicios
+No pudimos actualizar el servicio. Probá de nuevo.
+Precios y duraciones que se usan al crear turnos.
+mx-auto h-6 w-6 text-muted-foreground
+Todavía no hay servicios cargados.
+Oferta
+Activo
+No pudimos guardar el servicio. Probá de nuevo.
+CalendarDays
+M8 2v4
+1cmpym
+M16 2v4
+4m81vk
+1hopcy
+M3 10h18
+8toen8
+M8 14h.01
+6423bh
+M12 14h.01
+1etili
+M16 14h.01
+1gbofw
+M8 18h.01
+lrp35t
+M12 18h.01
+mhygvu
+M16 18h.01
+kzsmim
+Users
+M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2
+1yyitq
+nufk8
+M22 21v-2a4 4 0 0 0-3-3.87
+kshegd
+M16 3.13a4 4 0 0 1 0 7.75
+1da9ce
